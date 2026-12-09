@@ -1,6 +1,6 @@
 # Playwright + Pytest: Sauce Demo UI Tests
 
-[![tests](https://github.com/<your-username>/playwright-saucedemo/actions/workflows/tests.yml/badge.svg)](https://github.com/<your-username>/playwright-saucedemo/actions/workflows/tests.yml)
+[![tests](https://github.com/jofelb/playwright-saucedemo/actions/workflows/tests.yml/badge.svg)](https://github.com/jofelb/playwright-saucedemo/actions/workflows/tests.yml)
 
 Automated UI tests for [Sauce Demo](https://www.saucedemo.com), a public practice shop, written in **Python** with
 **Playwright** and **Pytest**. The tests run in **Chromium, Firefox and WebKit** on every push and pull request
